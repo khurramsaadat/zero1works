@@ -20,7 +20,7 @@ const blogPosts = [
     title: "Making Your Website Agent-Ready - The 2026 Checklist",
     excerpt: "AI crawlers from ChatGPT, Perplexity, and Claude now visit your site daily. Here is exactly what they need to read it properly.",
     category: "AI & Technology",
-    date: "December 10, 2026",
+    date: "December 2026",
     readTime: "7 min read",
   },
   {
@@ -28,7 +28,7 @@ const blogPosts = [
     title: "Next.js Static Export - Ship Faster, Host Cheaper",
     excerpt: "Why static export is the smartest default for agency sites, and how to deploy it on Hostinger and Netlify in minutes.",
     category: "Web Development",
-    date: "November 25, 2026",
+    date: "November 2026",
     readTime: "6 min read",
   },
   {
@@ -36,7 +36,7 @@ const blogPosts = [
     title: "Portfolio Design That Converts - Lessons from 72 Live Projects",
     excerpt: "Category grouping, live-link cards, and mobile-first grids. The patterns we use to turn portfolio browsers into paying clients.",
     category: "Design",
-    date: "November 8, 2026",
+    date: "November 2026",
     readTime: "5 min read",
   },
   {
@@ -44,7 +44,7 @@ const blogPosts = [
     title: "Building Accessible Websites in 2026 - A Practical Guide",
     excerpt: "Accessibility is no longer optional. Learn how WCAG 2.2 compliance benefits your users and your search rankings.",
     category: "Accessibility",
-    date: "October 15, 2026",
+    date: "October 2026",
     readTime: "7 min read",
   },
   {
@@ -52,7 +52,7 @@ const blogPosts = [
     title: "Server Components vs Client Components - When to Use Each",
     excerpt: "A clear decision framework for choosing between React Server Components and Client Components in Next.js applications.",
     category: "Web Development",
-    date: "September 10, 2026",
+    date: "September 2026",
     readTime: "8 min read",
   },
   {
@@ -60,7 +60,7 @@ const blogPosts = [
     title: "The Real Cost of a Slow Website - Performance Metrics That Matter",
     excerpt: "How Core Web Vitals directly impact your conversion rates and what you can do to fix poor scores today.",
     category: "Performance",
-    date: "August 18, 2026",
+    date: "August 2026",
     readTime: "6 min read",
   },
   {
@@ -68,7 +68,7 @@ const blogPosts = [
     title: "AI-Powered Customer Support - Implementation Without the Hype",
     excerpt: "Practical approaches to integrating AI chatbots and support tools that actually help your customers.",
     category: "AI & Technology",
-    date: "July 22, 2026",
+    date: "July 2026",
     readTime: "9 min read",
   },
   {
@@ -76,7 +76,7 @@ const blogPosts = [
     title: "Mobile Commerce Trends Driving Sales in 2026",
     excerpt: "From one-tap checkout to AR product previews, the mobile commerce features that convert browsers into buyers.",
     category: "E-Commerce",
-    date: "June 14, 2026",
+    date: "June 2026",
     readTime: "6 min read",
   },
   {
@@ -84,7 +84,7 @@ const blogPosts = [
     title: "Designing for Dark Mode - Beyond Inverting Colours",
     excerpt: "A complete guide to implementing dark mode that looks intentional, not like an afterthought.",
     category: "Design",
-    date: "May 20, 2026",
+    date: "May 2026",
     readTime: "5 min read",
   },
   {
@@ -92,7 +92,7 @@ const blogPosts = [
     title: "Why Your Business Needs a Progressive Web App in 2026",
     excerpt: "PWAs deliver app-like experiences without app store friction. Here is when they make sense for your business.",
     category: "Mobile Development",
-    date: "April 8, 2026",
+    date: "April 2026",
     readTime: "7 min read",
   },
   {
@@ -100,7 +100,7 @@ const blogPosts = [
     title: "Local SEO for UK Small Businesses - A Step-by-Step Guide",
     excerpt: "Rank higher in your local area with these proven local SEO strategies tailored for the UK market.",
     category: "SEO",
-    date: "March 12, 2026",
+    date: "March 2026",
     readTime: "8 min read",
   },
   {
@@ -108,7 +108,7 @@ const blogPosts = [
     title: "Zero Trust Security for Web Applications",
     excerpt: "How to implement zero trust architecture in your web applications without slowing down your development team.",
     category: "Security",
-    date: "February 5, 2026",
+    date: "February 2026",
     readTime: "10 min read",
   },
   {
@@ -116,7 +116,7 @@ const blogPosts = [
     title: "Serverless vs Traditional Hosting - A 2026 Cost Comparison",
     excerpt: "Real numbers comparing serverless platforms, VPS hosting, and managed services for different project sizes.",
     category: "Cloud Computing",
-    date: "January 18, 2026",
+    date: "January 2026",
     readTime: "7 min read",
   },
   // 2025
@@ -125,7 +125,7 @@ const blogPosts = [
     title: "Year in Review - What We Learned Building 20 Websites in 2025",
     excerpt: "Our team reflects on the patterns, tools, and lessons from a year of shipping client projects.",
     category: "Business",
-    date: "December 15, 2025",
+    date: "December 2025",
     readTime: "6 min read",
   },
   {
@@ -133,7 +133,7 @@ const blogPosts = [
     title: "CI/CD Pipelines for Static Sites - Automate Your Deployments",
     excerpt: "Set up automated testing, building, and deployment for your Next.js static export in under an hour.",
     category: "DevOps",
-    date: "November 20, 2025",
+    date: "November 2025",
     readTime: "8 min read",
   },
   {
@@ -141,7 +141,7 @@ const blogPosts = [
     title: "E-Commerce Checkout Optimisation - Reducing Cart Abandonment",
     excerpt: "Data-driven strategies to streamline your checkout flow and recover lost sales.",
     category: "E-Commerce",
-    date: "October 10, 2025",
+    date: "October 2025",
     readTime: "7 min read",
   },
   {
@@ -149,7 +149,7 @@ const blogPosts = [
     title: "The Complete Guide to Web Fonts and Performance",
     excerpt: "How to load custom fonts without hurting your page speed - font-display, subsetting, and variable fonts explained.",
     category: "Performance",
-    date: "September 22, 2025",
+    date: "September 2025",
     readTime: "6 min read",
   },
   {
@@ -157,7 +157,7 @@ const blogPosts = [
     title: "Building a Design System from Scratch with Tailwind CSS",
     excerpt: "Create a consistent, reusable component library that scales with your product and team.",
     category: "Design",
-    date: "August 14, 2025",
+    date: "August 2025",
     readTime: "9 min read",
   },
   {
@@ -165,7 +165,7 @@ const blogPosts = [
     title: "React 19 - What Changed and How to Migrate",
     excerpt: "A practical migration guide covering Server Components, Actions, and the new hooks in React 19.",
     category: "Web Development",
-    date: "July 8, 2025",
+    date: "July 2025",
     readTime: "10 min read",
   },
   {
@@ -173,7 +173,7 @@ const blogPosts = [
     title: "API Security - Protecting Your Endpoints from Common Attacks",
     excerpt: "Rate limiting, input validation, CORS, and authentication patterns every API developer should implement.",
     category: "Security",
-    date: "June 18, 2025",
+    date: "June 2025",
     readTime: "8 min read",
   },
   {
@@ -181,7 +181,7 @@ const blogPosts = [
     title: "How AI is Changing Web Design Workflows",
     excerpt: "From AI-generated layouts to automated testing, the tools that are reshaping how agencies work.",
     category: "AI & Technology",
-    date: "May 12, 2025",
+    date: "May 2025",
     readTime: "6 min read",
   },
   {
@@ -189,7 +189,7 @@ const blogPosts = [
     title: "Technical SEO Audit Checklist for 2025",
     excerpt: "A comprehensive checklist covering crawlability, indexation, structured data, and Core Web Vitals.",
     category: "SEO",
-    date: "April 22, 2025",
+    date: "April 2025",
     readTime: "9 min read",
   },
   {
@@ -197,7 +197,7 @@ const blogPosts = [
     title: "Cross-Platform Mobile Development - React Native vs Flutter",
     excerpt: "An honest comparison of the two leading cross-platform frameworks based on real project experience.",
     category: "Mobile Development",
-    date: "March 15, 2025",
+    date: "March 2025",
     readTime: "7 min read",
   },
   {
@@ -205,7 +205,7 @@ const blogPosts = [
     title: "Choosing the Right Cloud Provider for Your Web Application",
     excerpt: "AWS, Azure, GCP, or a simpler alternative? A decision framework based on your project requirements and budget.",
     category: "Cloud Computing",
-    date: "February 10, 2025",
+    date: "February 2025",
     readTime: "8 min read",
   },
   {
@@ -213,7 +213,7 @@ const blogPosts = [
     title: "Static Site Generation - Why Speed and Security Win",
     excerpt: "How static exports with Next.js deliver faster load times, better security, and lower hosting costs.",
     category: "Web Development",
-    date: "January 20, 2025",
+    date: "January 2025",
     readTime: "6 min read",
   },
   // Nov-Dec 2024 (original posts - cleaned up)
@@ -222,7 +222,7 @@ const blogPosts = [
     title: "The Future of Web Development - Trends to Watch",
     excerpt: "Explore the latest trends shaping the web development landscape, from AI integration to progressive web apps.",
     category: "Web Development",
-    date: "December 15, 2024",
+    date: "December 2024",
     readTime: "5 min read",
   },
   {
@@ -230,7 +230,7 @@ const blogPosts = [
     title: "Building Scalable E-Commerce Solutions",
     excerpt: "Learn how to create robust e-commerce platforms that can handle growth and provide excellent user experiences.",
     category: "E-Commerce",
-    date: "December 12, 2024",
+    date: "December 2024",
     readTime: "7 min read",
   },
   {
@@ -238,7 +238,7 @@ const blogPosts = [
     title: "UI/UX Design Principles for Better User Engagement",
     excerpt: "Discover key design principles that can significantly improve user engagement and conversion rates.",
     category: "Design",
-    date: "December 10, 2024",
+    date: "December 2024",
     readTime: "6 min read",
   },
   {
@@ -246,7 +246,7 @@ const blogPosts = [
     title: "Mobile-First Development - Why It Matters More Than Ever",
     excerpt: "Understanding the importance of mobile-first approach in today's digital landscape and how to implement it effectively.",
     category: "Mobile Development",
-    date: "December 8, 2024",
+    date: "December 2024",
     readTime: "4 min read",
   },
   {
@@ -254,7 +254,7 @@ const blogPosts = [
     title: "SEO Strategies That Actually Work",
     excerpt: "Cut through the noise and focus on SEO strategies that deliver real results for your website visibility.",
     category: "SEO",
-    date: "December 5, 2024",
+    date: "December 2024",
     readTime: "8 min read",
   },
   {
@@ -262,7 +262,7 @@ const blogPosts = [
     title: "The Rise of AI in Web Development",
     excerpt: "Explore how artificial intelligence is revolutionising web development and the tools you should know about.",
     category: "AI & Technology",
-    date: "December 3, 2024",
+    date: "December 2024",
     readTime: "6 min read",
   },
   {
@@ -270,7 +270,7 @@ const blogPosts = [
     title: "Performance Optimisation - Making Your Website Lightning Fast",
     excerpt: "Learn practical techniques to optimise your website performance and improve user experience.",
     category: "Performance",
-    date: "November 30, 2024",
+    date: "November 2024",
     readTime: "7 min read",
   },
   {
@@ -278,7 +278,7 @@ const blogPosts = [
     title: "Cybersecurity Best Practices for Web Applications",
     excerpt: "Essential security measures every web developer should implement to protect applications and user data.",
     category: "Security",
-    date: "November 28, 2024",
+    date: "November 2024",
     readTime: "9 min read",
   },
   {
@@ -286,7 +286,7 @@ const blogPosts = [
     title: "Cloud Computing for Small Businesses - A Complete Guide",
     excerpt: "Everything small businesses need to know about leveraging cloud computing for growth and efficiency.",
     category: "Cloud Computing",
-    date: "November 25, 2024",
+    date: "November 2024",
     readTime: "10 min read",
   },
 ];
