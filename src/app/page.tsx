@@ -1,7 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import WhyChooseUs from "@/components/WhyChooseUs";
-import FeaturesCarousel from "@/components/FeaturesCarousel";
+import PortfolioCategories from "@/components/PortfolioCategories";
 import PartnerScroll from "@/components/PartnerScroll";
 import ContactUs from "@/components/ContactUs";
 import Footer from "@/components/Footer";
@@ -12,7 +12,7 @@ export default function Home() {
       <Navbar />
       <Hero />
       <WhyChooseUs />
-      <FeaturesCarousel />
+      <PortfolioCategories />
       <PartnerScroll />
       <ContactUs />
       <Footer />
