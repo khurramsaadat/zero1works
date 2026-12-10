@@ -54,7 +54,7 @@ const Hero = () => {
             <div className="space-y-4">
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
                 <span className="text-white text-shadow-lg animate-fade-up">
-                  71 Live Projects.
+                  72 Live Projects.
                 </span>
                 <br />
                 <span className="text-gray-300 text-shadow-lg animate-fade-up animate-delay-200">
@@ -71,7 +71,7 @@ const Hero = () => {
             <div className="grid grid-cols-3 gap-6 py-6 animate-fade-up animate-delay-400">
               <div className="text-center">
                 <CounterAnimation
-                  value="71"
+                  value="72"
                   className="text-2xl md:text-3xl font-bold text-white text-shadow-lg"
                 />
                 <div className="text-sm text-gray-200 text-shadow-sm">Live Projects</div>

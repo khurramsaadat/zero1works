@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
 
+# Sitemap location
 Sitemap: https://zerooneworks.com/sitemap.xml
+
+# Content signals for AI crawlers
+Content-Signal: search=yes, ai-train=no, ai-summary=yes

@@ -1,0 +1,44 @@
+{
+  "name": "Zero One Works",
+  "version": "1.0.0",
+  "description": "Manchester-based web design and development agency with 72 live projects across 15 industries.",
+  "url": "https://zerooneworks.com",
+  "capabilities": {
+    "tools": [
+      {
+        "name": "contact_zero_one_works",
+        "description": "Send a contact enquiry to Zero One Works Ltd, a Manchester web development agency.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string", "description": "Full name of the sender" },
+            "email": { "type": "string", "description": "Email address of the sender" },
+            "message": { "type": "string", "description": "Message body" }
+          },
+          "required": ["name", "email", "message"]
+        }
+      }
+    ],
+    "resources": [
+      {
+        "name": "portfolio",
+        "description": "Browse 72 live web projects across 15 industries",
+        "url": "https://zerooneworks.com/portfolio/"
+      },
+      {
+        "name": "services",
+        "description": "Web development, mobile apps, e-commerce, UI/UX design, SEO, and maintenance",
+        "url": "https://zerooneworks.com/services/"
+      },
+      {
+        "name": "llms_summary",
+        "description": "LLM-friendly plain text summary of the site",
+        "url": "https://zerooneworks.com/llms.txt"
+      }
+    ]
+  },
+  "contact": {
+    "email": "khurram@zerooneworks.com",
+    "url": "https://zerooneworks.com/#contact"
+  }
+}

@@ -1,0 +1,60 @@
+# Zero One Works Ltd
+
+> Manchester-based web design and development agency. 72 live projects across 15 industries. Every project ships live and links to a real, working site.
+
+## About
+
+Zero One Works Ltd builds high-performance websites, web applications, mobile apps, and e-commerce solutions for businesses. Based in Manchester, UK, we serve clients across the UK and internationally. Our dedicated development teams handle end-to-end delivery from concept to launch.
+
+- Founded: 2024
+- Location: Manchester, UK (M18 7WQ)
+- Contact: khurram@zerooneworks.com
+- Website: https://zerooneworks.com
+
+## Services
+
+- [Web Development](https://zerooneworks.com/services/web-development/): Custom websites and web applications built with Next.js, React, and modern frameworks.
+- [Mobile App Development](https://zerooneworks.com/services/mobile-app-development/): Cross-platform mobile applications for iOS and Android.
+- [E-Commerce Solutions](https://zerooneworks.com/services/e-commerce-solutions/): Online stores with payment integration and inventory management.
+- [UI/UX Design](https://zerooneworks.com/services/ui-ux-design/): User interface and experience design that converts visitors into customers.
+- [Digital Marketing](https://zerooneworks.com/services/digital-marketing/): SEO, content marketing, and paid advertising campaigns.
+- [Maintenance & Support](https://zerooneworks.com/services/maintenance-support/): Ongoing website maintenance, security updates, and technical support.
+
+## Portfolio
+
+72 live projects across 15 industries:
+
+- [Games](https://zerooneworks.com/portfolio/games/) (9 projects): Browser games including 3D racing, chess, arcade classics
+- [Productivity](https://zerooneworks.com/portfolio/productivity/) (8 projects): Task managers, timers, note-taking apps
+- [Hospitality & Travel](https://zerooneworks.com/portfolio/hospitality-and-travel/) (8 projects): Restaurants, salons, tour booking platforms
+- [Utilities](https://zerooneworks.com/portfolio/utilities/) (6 projects): PDF tools, image converters, file managers
+- [Business Tools](https://zerooneworks.com/portfolio/business-tools/) (5 projects): Dashboards, galleries, scheduling systems
+- [Education](https://zerooneworks.com/portfolio/education/) (5 projects): Learning platforms, Quran apps, 3D explorers
+- [Finance](https://zerooneworks.com/portfolio/finance/) (5 projects): Stock trackers, calculators, market dashboards
+- [Health & Wellness](https://zerooneworks.com/portfolio/health-and-wellness/) (6 projects): Fitness trackers, gym sites, health tools
+- [Creative & Media](https://zerooneworks.com/portfolio/creative-and-media/) (4 projects): Photo editors, watermark tools, radio
+- [Real Estate](https://zerooneworks.com/portfolio/real-estate/) (3 projects): Property developers, service charge guides
+- [Templates](https://zerooneworks.com/portfolio/templates/) (3 projects): SaaS landing pages, agency and estate templates
+- [Automotive](https://zerooneworks.com/portfolio/automotive/) (2 projects): Motorcycle dealership, 3D car inspector
+- [Design Agency](https://zerooneworks.com/portfolio/design-agency/) (2 projects): Agency showcases and portfolios
+- [PDF Tools](https://zerooneworks.com/portfolio/pdf-tools/) (2 projects): PDF suite and document merger
+- [Video Tools](https://zerooneworks.com/portfolio/video-tools/) (2 projects): Video encoder, encrypted video calls
+
+## Key Pages
+
+- [Homepage](https://zerooneworks.com/)
+- [About](https://zerooneworks.com/about/)
+- [Portfolio](https://zerooneworks.com/portfolio/)
+- [Services](https://zerooneworks.com/services/)
+- [Process](https://zerooneworks.com/process/)
+- [Blog](https://zerooneworks.com/blog/)
+- [Careers](https://zerooneworks.com/careers/)
+- [Privacy Policy](https://zerooneworks.com/privacy-policy/)
+- [Terms of Service](https://zerooneworks.com/terms-of-service/)
+
+## Optional
+
+- [Sitemap](https://zerooneworks.com/sitemap.xml)
+- [Blog: Building Accessible Websites in 2026](https://zerooneworks.com/blog/building-accessible-websites-in-2026-a-practical-guide/)
+- [Blog: Server Components vs Client Components](https://zerooneworks.com/blog/server-components-vs-client-components-when-to-use-each/)
+- [Blog: The Real Cost of a Slow Website](https://zerooneworks.com/blog/the-real-cost-of-a-slow-website-performance-metrics-that-matter/)

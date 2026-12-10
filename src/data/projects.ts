@@ -92,6 +92,7 @@ const RAW_PROJECTS: Project[] = [
   { id: 70, title: "Streakyear", description: "Year-view habit streak tracker with heatmap", image: "/images/portfolio/streakyear.png", category: "Productivity", link: "https://steakyear.netlify.app/" },
   { id: 71, title: "ELEVATE Fitness", description: "Gym chain across Dubai, Abu Dhabi and Sharjah", image: "/images/portfolio/elevate-fitness.png", category: "Health & Fitness", link: "https://elevate-fitnesss.netlify.app/" },
   { id: 72, title: "Live Stocks", description: "Real-time stock price tracker and watchlist", image: "/images/portfolio/live-stocks.png", category: "Finance", link: "https://stocks-main.netlify.app/" },
+  { id: 73, title: "Aero Gym", description: "Personal workout tracker with exercise logging and body measurements", image: "/images/portfolio/aero-gym.png", category: "Health & Fitness", link: "https://aero-gym.netlify.app/" },
 ];
 
 /* Apply category merges to produce the final projects array */

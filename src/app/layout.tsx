@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     default: "Zero One Works Ltd - Web Design & Development Agency in Manchester",
     template: "%s | Zero One Works Ltd",
   },
-  description: "Manchester-based web design agency with 59 live projects. We build high-performance websites, mobile apps, and e-commerce solutions that drive business growth.",
+  description: "Manchester-based web design agency with 72 live projects across 15 industries. We build high-performance websites, mobile apps, and e-commerce solutions that drive business growth.",
   metadataBase: new URL(siteUrl),
   alternates: {
     canonical: "/",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     url: siteUrl,
     siteName: "Zero One Works Ltd",
     title: "Zero One Works Ltd - Web Design & Development Agency",
-    description: "Manchester-based web design agency with 59 live projects. We build high-performance websites and applications.",
+    description: "Manchester-based web design agency with 72 live projects across 15 industries. We build high-performance websites and applications.",
     images: [
       {
         url: "/images/og-default.jpg",
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Zero One Works Ltd",
-    description: "Manchester-based web design agency with 59 live projects.",
+    description: "Manchester-based web design agency with 72 live projects across 15 industries.",
     images: ["/images/og-default.jpg"],
   },
   icons: {
@@ -69,7 +69,7 @@ export const metadata: Metadata = {
   },
 };
 
-/* JSON-LD structured data for Organization and WebSite */
+/* JSON-LD structured data: Organization, WebSite, WebPage, and ProfessionalService */
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -78,26 +78,36 @@ const jsonLd = {
       "@id": `${siteUrl}/#organization`,
       name: "Zero One Works Ltd",
       url: siteUrl,
-      logo: `${siteUrl}/images/ZeroOne logo.png`,
-      description: "Manchester-based web design and development agency.",
+      logo: {
+        "@type": "ImageObject",
+        url: `${siteUrl}/images/ZeroOne logo.png`,
+        width: 512,
+        height: 512,
+      },
+      description:
+        "Manchester-based web design and development agency with 72 live projects across 15 industries.",
+      foundingDate: "2024",
       address: {
         "@type": "PostalAddress",
         streetAddress: "1791 Holmcroft Rd",
         addressLocality: "Manchester",
         postalCode: "M18 7WQ",
+        addressRegion: "Greater Manchester",
         addressCountry: "GB",
       },
       contactPoint: {
         "@type": "ContactPoint",
         email: "khurram@zerooneworks.com",
+        telephone: "+44-161-000-0000",
         contactType: "customer service",
+        availableLanguage: ["English"],
       },
       sameAs: [
-        "https://facebook.com",
-        "https://twitter.com",
-        "https://linkedin.com",
-        "https://instagram.com",
-        "https://github.com",
+        "https://github.com/khurramsaadat",
+        "https://www.linkedin.com/company/zero-one-works",
+        "https://www.facebook.com/zerooneworks",
+        "https://www.instagram.com/zerooneworks",
+        "https://x.com/zerooneworks",
       ],
     },
     {
@@ -106,6 +116,36 @@ const jsonLd = {
       url: siteUrl,
       name: "Zero One Works Ltd",
       publisher: { "@id": `${siteUrl}/#organization` },
+    },
+    {
+      "@type": "WebPage",
+      "@id": `${siteUrl}/#webpage`,
+      url: siteUrl,
+      name: "Zero One Works Ltd - Web Design & Development Agency in Manchester",
+      isPartOf: { "@id": `${siteUrl}/#website` },
+      about: { "@id": `${siteUrl}/#organization` },
+      description:
+        "Manchester-based web design agency with 72 live projects across 15 industries. We build high-performance websites, mobile apps, and e-commerce solutions.",
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": `${siteUrl}/#service`,
+      name: "Zero One Works Ltd",
+      url: siteUrl,
+      provider: { "@id": `${siteUrl}/#organization` },
+      areaServed: { "@type": "Country", name: "United Kingdom" },
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Web Development Services",
+        itemListElement: [
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Web Development" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Mobile App Development" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "E-Commerce Solutions" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "UI/UX Design" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Digital Marketing" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Maintenance & Support" } },
+        ],
+      },
     },
   ],
 };
@@ -124,9 +164,42 @@ export default function RootLayout({
         />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        {/* Agent-readiness: advertise llms.txt and Markdown alternate via Link tags (Fix #13) */}
+        <link rel="alternate" type="text/markdown" href="/llms.txt" title="LLM-friendly summary" />
+        <link rel="author" href="/llms.txt" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        {/* WebMCP tool registration for in-browser agents (Fix #9) */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              if (typeof navigator !== 'undefined' && navigator.modelContext) {
+                navigator.modelContext.registerTool({
+                  name: 'contact_zero_one_works',
+                  description: 'Send a contact enquiry to Zero One Works Ltd, a Manchester web development agency.',
+                  inputSchema: {
+                    type: 'object',
+                    properties: {
+                      name: { type: 'string', description: 'Full name of the sender' },
+                      email: { type: 'string', description: 'Email address of the sender' },
+                      message: { type: 'string', description: 'Message body' }
+                    },
+                    required: ['name', 'email', 'message']
+                  },
+                  execute: async function(input) {
+                    var res = await fetch('https://formspree.io/f/xppplodd', {
+                      method: 'POST',
+                      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                      body: JSON.stringify(input)
+                    });
+                    return res.ok ? 'Message sent successfully.' : 'Failed to send message.';
+                  }
+                });
+              }
+            `,
+          }}
         />
       </head>
       <body
