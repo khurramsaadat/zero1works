@@ -66,7 +66,7 @@ const Portfolio = () => {
   const [search, setSearch] = useState("");
   const [sort, setSort] = useState<SortOption>("newest");
   const gridRef = useRef<HTMLDivElement>(null);
-  const projectsPerPage = 12;
+  const projectsPerPage = 20;
 
   /* Projects and categories from shared data source */
   const projects = sharedProjects;

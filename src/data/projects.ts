@@ -128,11 +128,22 @@ export function getCategoryFromSlug(slug: string): string | undefined {
   return categories.find((c) => getCategorySlug(c) === slug);
 }
 
-/* Get all projects for a category slug */
+/* Custom project display order for specific categories */
+const CATEGORY_PROJECT_ORDER: Record<string, number[]> = {
+  "Finance": [72, 33, 44, 67, 32],
+  "Health & Wellness": [73, 71, 51, 31, 66, 35],
+};
+
+/* Get all projects for a category slug, respecting custom order when defined */
 export function getCategoryProjects(slug: string): Project[] {
   const name = getCategoryFromSlug(slug);
   if (!name) return [];
-  return projects.filter((p) => p.category === name);
+  const catProjects = projects.filter((p) => p.category === name);
+  const order = CATEGORY_PROJECT_ORDER[name];
+  if (!order) return catProjects;
+  return order
+    .map((id) => catProjects.find((p) => p.id === id))
+    .filter(Boolean) as Project[];
 }
 
 /* Cover images per category (Pexels stock photos) */
@@ -154,7 +165,13 @@ const CATEGORY_COVERS: Record<string, string> = {
   "Video Tools": "/images/categories/video-tools.jpg",
 };
 
-/* Build full category metadata list sorted by project count (highest first) */
+/* Homepage category display priority (lower = shown first) */
+const CATEGORY_PRIORITY: Record<string, number> = {
+  "Finance": 1,
+  "Health & Wellness": 2,
+};
+
+/* Build full category metadata list: pinned categories first, then by project count */
 export const categoryMetas: CategoryMeta[] = categories
   .map((name) => ({
     name,
@@ -162,4 +179,9 @@ export const categoryMetas: CategoryMeta[] = categories
     image: CATEGORY_COVERS[name] ?? "/images/categories/default.jpg",
     count: projects.filter((p) => p.category === name).length,
   }))
-  .sort((a, b) => b.count - a.count);
+  .sort((a, b) => {
+    const pa = CATEGORY_PRIORITY[a.name] ?? 999;
+    const pb = CATEGORY_PRIORITY[b.name] ?? 999;
+    if (pa !== pb) return pa - pb;
+    return b.count - a.count;
+  });
