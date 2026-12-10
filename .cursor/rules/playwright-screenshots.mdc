@@ -1,0 +1,60 @@
+---
+description: How to save Playwright MCP screenshots to the actual workspace filesystem.
+alwaysApply: true
+---
+
+# Playwright MCP Screenshot Rule
+
+## Problem
+The `browser_take_screenshot` tool with a `filename` parameter saves files into Playwright's internal `.playwright-mcp/` virtual store – NOT into the workspace filesystem. Files saved this way cannot be found on disk, copied, committed to git, or used by the build.
+
+## Solution
+Always use `browser_run_code_unsafe` with **absolute paths** when screenshots must land on the real filesystem (e.g. for portfolio images, public assets, or any file that needs to exist in the repo).
+
+### Single screenshot
+```js
+async (page) => {
+  await page.goto('https://example.com', { waitUntil: 'networkidle', timeout: 15000 });
+  await page.waitForTimeout(2000);
+  await page.screenshot({
+    path: 'D:\\APPS\\CURSOR AI\\zero1works-main\\zero1works-hostinger\\public\\images\\portfolio\\example.png',
+    type: 'png'
+  });
+  return 'done';
+}
+```
+
+### Batch screenshots (multiple sites)
+```js
+async (page) => {
+  const sites = [
+    ['name', 'https://url.netlify.app/'],
+  ];
+  const dir = 'D:\\APPS\\CURSOR AI\\zero1works-main\\zero1works-hostinger\\public\\images\\portfolio';
+  await page.setViewportSize({ width: 1280, height: 800 });
+  const results = [];
+  for (const [name, url] of sites) {
+    try {
+      await page.goto(url, { waitUntil: 'networkidle', timeout: 15000 });
+      await page.waitForTimeout(2000);
+      await page.screenshot({ path: dir + '\\' + name + '.png', type: 'png' });
+      results.push(name + ': OK');
+    } catch (e) {
+      results.push(name + ': ' + e.message);
+    }
+  }
+  return results.join('\n');
+}
+```
+
+## When to use what
+| Need | Tool |
+|---|---|
+| Quick visual check (not saved to repo) | `browser_take_screenshot` |
+| File must exist on disk (git, build, deploy) | `browser_run_code_unsafe` with absolute path |
+
+## Key details
+- Always use **double-backslash** (`\\`) in path strings for Windows.
+- Always use **absolute paths** – relative paths resolve against Playwright's working directory, not the workspace.
+- Use `waitUntil: 'networkidle'` + `waitForTimeout(2000)` so the page fully renders before capture.
+- After saving, verify files exist with `Get-ChildItem` in the target directory.

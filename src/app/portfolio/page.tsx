@@ -119,7 +119,6 @@ const Portfolio = () => {
     { id: 49, title: "Grand Prix", description: "Browser-based 3D racing with lap timing", image: "/images/portfolio/grandprix.jpg", category: "Games", link: "https://grandprix-race.netlify.app/" },
     { id: 50, title: "Snake AI", description: "Terminal snake with AI mode and hacker aesthetic", image: "/images/portfolio/snake-ai.jpg", category: "Games", link: "https://snake-z-dot-ai.netlify.app/" },
     { id: 51, title: "IronLog AI", description: "AI gym workout logger with Google AI Studio", image: "/images/portfolio/ironlog.jpg", category: "Health & Fitness", link: "https://ironlog-ai-studio.netlify.app/" },
-    { id: 52, title: "DumbbellHome", description: "Home dumbbell workout dashboard", image: "/images/portfolio/dumbbell.jpg", category: "Health & Fitness", link: "https://dumbbell-home.netlify.app/" },
     { id: 53, title: "Playland", description: "Kids arcade with 15 fun browser games", image: "/images/portfolio/playland.jpg", category: "Games", link: "https://baba-games.netlify.app/" },
     { id: 54, title: "Solitaire", description: "Classic card solitaire with Draw 1 and Draw 3", image: "/images/portfolio/solitaire.jpg", category: "Games", link: "https://baba-solitaire.netlify.app/" },
     { id: 55, title: "AppSphere", description: "Modern SaaS landing page template", image: "/images/portfolio/appsphere.jpg", category: "Templates", link: "https://app-sphere-app.netlify.app/" },
@@ -127,6 +126,19 @@ const Portfolio = () => {
     { id: 57, title: "Dubi Developers", description: "Dubai property developer with 15 live projects", image: "/images/portfolio/dubi-developers.jpg", category: "Real Estate", link: "https://dubi-developers.netlify.app/" },
     { id: 58, title: "Pomodoro", description: "Focus timer with task queue and daily goals", image: "/images/portfolio/pomodoro.jpg", category: "Productivity", link: "https://po-modoro.netlify.app/" },
     { id: 59, title: "PomoFlow", description: "Minimal Pomodoro with Focus and Break modes", image: "/images/portfolio/pomoflow.jpg", category: "Productivity", link: "https://pomoflow-ticking.netlify.app/" },
+    { id: 60, title: "TaskPad", description: "Minimal to-do list with drag-and-drop sorting", image: "/images/portfolio/taskpad.png", category: "Productivity", link: "https://taskpad-01.netlify.app/" },
+    { id: 61, title: "Dialect Studio", description: "Spoken Arabic study tool with dialect comparison", image: "/images/portfolio/dialect-studio.png", category: "Education", link: "https://dialect-studio.netlify.app/" },
+    { id: 62, title: "SVG Studio", description: "Pixel-to-vector path converter and editor", image: "/images/portfolio/svg-studio.png", category: "Creative Tools", link: "https://svg-studio-live.netlify.app/" },
+    { id: 63, title: "Boxster 3D", description: "Interactive 3D CAD inspector for Porsche 718", image: "/images/portfolio/boxster-3d.png", category: "Automotive", link: "https://boxster-s.netlify.app/" },
+    { id: 64, title: "Wadi Climb", description: "Bouldering gym in Al Quoz, Dubai", image: "/images/portfolio/wadi-climb.png", category: "Hospitality", link: "https://wadi-climb.netlify.app/" },
+    { id: 65, title: "TaskFlow", description: "Project management dashboard with team boards", image: "/images/portfolio/taskflow.png", category: "Productivity", link: "https://taskflow-k.netlify.app/" },
+    { id: 66, title: "BloodWorks Health", description: "AI blood report decoder and health insights", image: "/images/portfolio/bloodworks-health.png", category: "Health & Fitness", link: "https://bloodworks-health.netlify.app/" },
+    { id: 67, title: "MarketCap", description: "Crypto and stock portfolio tracking dashboard", image: "/images/portfolio/marketcap.png", category: "Finance", link: "https://marketcap-zeroone.netlify.app/" },
+    { id: 68, title: "Acre & Arch", description: "Luxury architectural design and renovation firm", image: "/images/portfolio/acre-arch.png", category: "Real Estate", link: "https://acre-arch.netlify.app/" },
+    { id: 69, title: "Hush Timer", description: "Minimal daily focus and meditation timer", image: "/images/portfolio/hush-timer.png", category: "Productivity", link: "https://hush-timer.netlify.app/" },
+    { id: 70, title: "Streakyear", description: "Year-view habit streak tracker with heatmap", image: "/images/portfolio/streakyear.png", category: "Productivity", link: "https://steakyear.netlify.app/" },
+    { id: 71, title: "ELEVATE Fitness", description: "Gym chain across Dubai, Abu Dhabi and Sharjah", image: "/images/portfolio/elevate-fitness.png", category: "Health & Fitness", link: "https://elevate-fitnesss.netlify.app/" },
+    { id: 72, title: "Live Stocks", description: "Real-time stock price tracker and watchlist", image: "/images/portfolio/live-stocks.png", category: "Finance", link: "https://stocks-main.netlify.app/" },
   ];
 
   /* imagesLoaded is always true (skeleton removed to avoid set-state-in-effect) */
