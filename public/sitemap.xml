@@ -20,6 +20,7 @@
   <url><loc>https://zerooneworks.com/privacy-policy/</loc><lastmod>2026-12-10</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://zerooneworks.com/terms-of-service/</loc><lastmod>2026-12-10</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://zerooneworks.com/cookie-policy/</loc><lastmod>2026-12-10</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://zerooneworks.com/contact/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://zerooneworks.com/sitemap-page/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
   <!-- Portfolio category pages -->
   <url><loc>https://zerooneworks.com/portfolio/automotive/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -38,6 +39,9 @@
   <url><loc>https://zerooneworks.com/portfolio/utilities/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://zerooneworks.com/portfolio/video-tools/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <!-- Blog posts -->
+  <url><loc>https://zerooneworks.com/blog/making-your-website-agent-ready-the-2026-checklist/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zerooneworks.com/blog/next-js-static-export-ship-faster-host-cheaper/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://zerooneworks.com/blog/portfolio-design-that-converts-lessons-from-72-live-projects/</loc><lastmod>2026-11-08</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zerooneworks.com/blog/building-accessible-websites-in-2026-a-practical-guide/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zerooneworks.com/blog/server-components-vs-client-components-when-to-use-each/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://zerooneworks.com/blog/the-real-cost-of-a-slow-website-performance-metrics-that-matter/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>

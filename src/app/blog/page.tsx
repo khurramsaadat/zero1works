@@ -16,6 +16,30 @@ const POSTS_PER_PAGE = 12;
 const blogPosts = [
   // 2026
   {
+    id: 34,
+    title: "Making Your Website Agent-Ready - The 2026 Checklist",
+    excerpt: "AI crawlers from ChatGPT, Perplexity, and Claude now visit your site daily. Here is exactly what they need to read it properly.",
+    category: "AI & Technology",
+    date: "December 10, 2026",
+    readTime: "7 min read",
+  },
+  {
+    id: 33,
+    title: "Next.js Static Export - Ship Faster, Host Cheaper",
+    excerpt: "Why static export is the smartest default for agency sites, and how to deploy it on Hostinger and Netlify in minutes.",
+    category: "Web Development",
+    date: "November 25, 2026",
+    readTime: "6 min read",
+  },
+  {
+    id: 32,
+    title: "Portfolio Design That Converts - Lessons from 72 Live Projects",
+    excerpt: "Category grouping, live-link cards, and mobile-first grids. The patterns we use to turn portfolio browsers into paying clients.",
+    category: "Design",
+    date: "November 8, 2026",
+    readTime: "5 min read",
+  },
+  {
     id: 31,
     title: "Building Accessible Websites in 2026 - A Practical Guide",
     excerpt: "Accessibility is no longer optional. Learn how WCAG 2.2 compliance benefits your users and your search rankings.",

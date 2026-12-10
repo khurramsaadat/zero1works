@@ -116,7 +116,8 @@ const ContactUs = () => {
               <CardTitle className="text-gray-800 dark:text-gray-200">Send us a Message</CardTitle>
             </CardHeader>
             <CardContent>
-              <form onSubmit={handleSubmit} className="space-y-5" noValidate>
+              {/* @ts-expect-error toolname/tooldescription are WebMCP form annotations for AI agents */}
+              <form onSubmit={handleSubmit} className="space-y-5" noValidate toolname="contact_zero_one_works" tooldescription="Send a contact enquiry to Zero One Works Ltd, a Manchester web development agency.">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {/* Name */}
                   <div className="space-y-1.5">

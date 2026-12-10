@@ -86,6 +86,7 @@ const jsonLd = {
       },
       description:
         "Manchester-based web design and development agency with 72 live projects across 15 industries.",
+      telephone: "+44-161-000-0000",
       foundingDate: "2024",
       address: {
         "@type": "PostalAddress",
@@ -175,29 +176,31 @@ export default function RootLayout({
         <script
           dangerouslySetInnerHTML={{
             __html: `
-              if (typeof navigator !== 'undefined' && navigator.modelContext) {
-                navigator.modelContext.registerTool({
-                  name: 'contact_zero_one_works',
-                  description: 'Send a contact enquiry to Zero One Works Ltd, a Manchester web development agency.',
-                  inputSchema: {
-                    type: 'object',
-                    properties: {
-                      name: { type: 'string', description: 'Full name of the sender' },
-                      email: { type: 'string', description: 'Email address of the sender' },
-                      message: { type: 'string', description: 'Message body' }
+              try {
+                if (typeof navigator !== 'undefined' && navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
+                  navigator.modelContext.registerTool({
+                    name: 'contact_zero_one_works',
+                    description: 'Send a contact enquiry to Zero One Works Ltd, a Manchester web development agency.',
+                    inputSchema: {
+                      type: 'object',
+                      properties: {
+                        name: { type: 'string', description: 'Full name of the sender' },
+                        email: { type: 'string', description: 'Email address of the sender' },
+                        message: { type: 'string', description: 'Message body' }
+                      },
+                      required: ['name', 'email', 'message']
                     },
-                    required: ['name', 'email', 'message']
-                  },
-                  execute: async function(input) {
-                    var res = await fetch('https://formspree.io/f/xppplodd', {
-                      method: 'POST',
-                      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-                      body: JSON.stringify(input)
-                    });
-                    return res.ok ? 'Message sent successfully.' : 'Failed to send message.';
-                  }
-                });
-              }
+                    execute: async function(input) {
+                      var res = await fetch('https://formspree.io/f/xppplodd', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                        body: JSON.stringify(input)
+                      });
+                      return res.ok ? 'Message sent successfully.' : 'Failed to send message.';
+                    }
+                  });
+                }
+              } catch(e) {}
             `,
           }}
         />

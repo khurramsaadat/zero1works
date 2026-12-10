@@ -1,0 +1,18 @@
+# AI Agent-Readiness: Markdown content negotiation and Link headers
+# Hostinger runs Apache, so .htaccess rules apply to the static export.
+
+# Serve Markdown when agents request it via Accept header
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_ACCEPT} text/markdown
+  RewriteRule ^$ /index.md [L,T=text/markdown]
+  RewriteCond %{HTTP_ACCEPT} text/markdown
+  RewriteRule ^index\.html$ /index.md [L,T=text/markdown]
+</IfModule>
+
+# Advertise llms.txt and MCP server card via RFC 8288 Link header on homepage
+<IfModule mod_headers.c>
+  <FilesMatch "^index\.html$">
+    Header set Link "</llms.txt>; rel=\"alternate\"; type=\"text/markdown\", </.well-known/mcp/server-card.json>; rel=\"service-desc\""
+  </FilesMatch>
+</IfModule>
