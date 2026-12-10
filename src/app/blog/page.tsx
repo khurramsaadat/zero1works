@@ -362,9 +362,9 @@ const Blog = () => {
                       {visible[0].title}
                     </h3>
                     <p className="text-gray-600 dark:text-gray-400 mb-6">{visible[0].excerpt}</p>
-                    <div className="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mb-6">
-                      <span>Zero One Works</span>
+                    <div className="flex items-center gap-1 text-sm text-gray-500 dark:text-gray-400 mb-6">
                       <span>{visible[0].date}</span>
+                      <span>&nbsp;&middot;&nbsp;</span>
                       <span>{visible[0].readTime}</span>
                     </div>
                     <Button className="w-fit btn-hover-effect btn-primary-hover">Read More</Button>
@@ -385,8 +385,8 @@ const Blog = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {visible.slice(1).map((post) => (
               <Link key={post.id} href={`/blog/${slugify(post.title)}`}>
-                <Card className="card-hover-effect overflow-hidden cursor-pointer h-full">
-                  <div className="relative h-48">
+                <Card className="card-hover-effect overflow-hidden cursor-pointer h-full rounded-xl">
+                  <div className="relative h-56 lg:h-64">
                     <Image
                       src={getPostImage(post.id)}
                       alt={post.title}
@@ -395,29 +395,19 @@ const Blog = () => {
                       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                       loading="lazy"
                     />
-                    <div className="absolute top-4 right-4">
-                      <span className="bg-white/90 dark:bg-slate-800/90 text-gray-600 dark:text-gray-400 px-2 py-1 rounded-full text-xs font-medium">
+                    <div className="absolute top-4 left-4">
+                      <span className="bg-white/90 dark:bg-slate-800/90 text-gray-700 dark:text-gray-300 px-3 py-1 rounded-full text-xs font-semibold">
                         {post.category}
                       </span>
                     </div>
                   </div>
-                  <CardContent className="p-6">
-                    <h3 className="text-xl font-bold text-gray-800 dark:text-gray-200 mb-3 line-clamp-2">
+                  <CardContent className="p-5">
+                    <h3 className="text-lg font-bold text-gray-800 dark:text-gray-200 mb-2 line-clamp-2 leading-snug">
                       {post.title}
                     </h3>
-                    <p className="text-gray-600 dark:text-gray-400 mb-4 text-sm line-clamp-3">
-                      {post.excerpt}
+                    <p className="text-xs text-gray-500 dark:text-gray-400">
+                      {post.date} &nbsp;&middot;&nbsp; {post.readTime}
                     </p>
-                    <div className="flex items-center justify-between text-xs text-gray-500 dark:text-gray-400 mb-4">
-                      <span>Zero One Works</span>
-                      <span>{post.readTime}</span>
-                    </div>
-                    <div className="flex items-center justify-between">
-                      <span className="text-xs text-gray-500 dark:text-gray-400">{post.date}</span>
-                      <Button variant="outline" size="sm" className="btn-hover-effect btn-outline-hover">
-                        Read More
-                      </Button>
-                    </div>
                   </CardContent>
                 </Card>
               </Link>
